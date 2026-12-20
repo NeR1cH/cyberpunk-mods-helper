@@ -28,3 +28,6 @@ env/
 
 # Таблица «имя → модуль», которую пишет tools/r01_split.py
 tools/r01_where.json
+
+# Граф кода graphify: локальный, пересобирается хуками
+graphify-out/
