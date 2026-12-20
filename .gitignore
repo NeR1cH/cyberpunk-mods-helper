@@ -21,3 +21,10 @@ __pycache__/
 env/
 .vscode/*
 !.vscode/settings.json
+
+# Временные файлы атомарной записи и сохранённые повреждённые кэши
+*.tmp
+*.corrupt-*.json
+
+# Граф кода, который строит graphify (пересобирается командой graphify update .)
+graphify-out/
