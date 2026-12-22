@@ -31,3 +31,6 @@ tools/r01_where.json
 
 # Граф кода graphify: локальный, пересобирается хуками
 graphify-out/
+
+# Конфиг и кэш Serena (MCP-инструмент работы с кодом), локальные
+.serena/
